@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>QR-Code-Scanner</title>
+<link rel="stylesheet" href="design.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/></svg><h1>QR-Code-Scanner</h1></header>
+<main>
+  <button id="start" class="knopf"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/></svg> Kamera starten</button>
+  <div id="leiste" class="reihe" hidden>
+    <select id="kameras" aria-label="Kamera wählen"></select>
+    <button id="spiegeln" class="knopf leise">Spiegeln</button>
+    <button id="stopp" class="knopf leise">Kamera aus</button>
+  </div>
+  <p id="status" role="status">QR-Code vor die Webcam halten.</p>
+  <div id="bild" hidden><video id="video" playsinline muted class="spiegel"></video></div>
+  <section id="ergebnis" hidden>
+    <p id="text"></p>
+    <div class="reihe">
+      <button id="oeffnen" class="knopf">Link öffnen</button>
+      <button id="kopieren" class="knopf leise">Kopieren</button>
+      <button id="weiter" class="knopf gruen">Nächsten Code scannen</button>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>Das Kamerabild bleibt auf diesem Gerät. Es wird nichts gespeichert oder hochgeladen.</p>
+  <p>© 2026 Walteroelf · Work in Progress · <a href="https://github.com/Walteroelf/qr-code-scanner/blob/main/LICENSE.md" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a></p>
+</footer>
+<script src="lib/jsQR.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

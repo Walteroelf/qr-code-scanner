@@ -1,0 +1,17 @@
+/* QR-Code-Scanner: App-eigenes. Farben und Grundregeln aus design.css (nicht ändern). */
+@font-face { font-family: "Andika"; font-weight: 400; font-display: swap; src: url("../schriften/andika-400.woff2") format("woff2"); }
+@font-face { font-family: "Andika"; font-weight: 700; font-display: swap; src: url("../schriften/andika-700.woff2") format("woff2"); }
+[hidden] { display: none !important; }
+body { background: var(--hg); text-align: center; }
+header { display: flex; align-items: center; justify-content: center; gap: var(--a-2); padding: var(--a-2); background: var(--app-akzent); color: var(--dunkelblau); font-size: var(--gr-3); }
+h1 { margin: 0; font-size: inherit; line-height: 1.2; }
+main { max-width: 900px; margin: 0 auto; padding: var(--a-3) var(--a-2); }
+.reihe { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--a-2); }
+select { min-height: var(--knopf-hoehe); max-width: 100%; padding: 0 var(--a-2); border: var(--rand-breite) solid var(--rand); border-radius: var(--rundung); background: var(--karte); color: var(--text); }
+#status { font-size: var(--gr-2); }
+#bild { max-width: 800px; margin: 0 auto; }
+video { display: block; width: 100%; max-height: 55vh; border-radius: var(--rundung-gross); background: var(--flaeche-2); }
+video.spiegel { transform: scaleX(-1); }
+#ergebnis { background: var(--karte); border-radius: var(--rundung-gross); padding: var(--a-3); }
+#text { margin-top: 0; font-size: var(--gr-3); overflow-wrap: anywhere; white-space: pre-wrap; user-select: text; }
+footer { padding: var(--a-2); color: var(--leise); }
