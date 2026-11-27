@@ -15,3 +15,6 @@ video.spiegel { transform: scaleX(-1); }
 #ergebnis { background: var(--karte); border-radius: var(--rundung-gross); padding: var(--a-3); }
 #text { margin-top: 0; font-size: var(--gr-3); overflow-wrap: anywhere; white-space: pre-wrap; user-select: text; }
 footer { padding: var(--a-2); color: var(--leise); }
+/* Großer Start-Knopf, gut zu treffen an der Tafel */
+#start { min-height: 160px; min-width: min(100%, 480px); font-size: var(--gr-4); border-radius: var(--rundung-gross); gap: var(--a-2); }
+#start .symbol { width: 72px; height: 72px; }
